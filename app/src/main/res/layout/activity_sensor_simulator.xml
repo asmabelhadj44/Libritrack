@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📡 Simulateur Capteur IoT"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvSensorId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Capteur ID : chargement..."
+        android:textSize="12sp"
+        android:textColor="#9E9E9E"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Icône de présence -->
+    <ImageView
+        android:id="@+id/ivPresenceIcon"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:src="@android:drawable/presence_busy"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Statut présence -->
+    <TextView
+        android:id="@+id/tvPresenceStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔴 Étudiant ABSENT"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#B71C1C"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvInstructions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Appuyez sur un bouton pour simuler le capteur.\nCela déclenche la Cloud Function en temps réel."
+        android:textSize="13sp"
+        android:textColor="#757575"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Boutons simulation -->
+    <Button
+        android:id="@+id/btnPresent"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="✅  Étudiant PRÉSENT (sendPresence: true)"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnAbsent"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="❌  Étudiant ABSENT (sendPresence: false)"
+        android:backgroundTint="#B71C1C"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"/>
+
+</LinearLayout>

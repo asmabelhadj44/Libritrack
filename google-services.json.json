@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73662557149",
+    "project_id": "libritrack-c1421",
+    "storage_bucket": "libritrack-c1421.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73662557149:android:5a991951f9489d43f2e434",
+        "android_client_info": {
+          "package_name": "com.libitrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNp8uZP1DiYCMBzvrCpVt6BO_EkIOeCFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

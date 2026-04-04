@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Section Tables -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tables de la bibliothèque"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerTables"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnAddTable"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="➕  Ajouter une table"
+        android:backgroundTint="#1565C0"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Section Statistiques -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Statistiques"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#E8EAF6"
+        android:padding="14dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView android:id="@+id/tvStatActives"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Actives   : —"
+            android:textSize="14sp" android:textColor="#2E7D32"/>
+
+        <TextView android:id="@+id/tvStatAnnulees"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Annulées  : —"
+            android:textSize="14sp" android:textColor="#B71C1C"/>
+
+        <TextView android:id="@+id/tvStatTerminees"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terminées : —"
+            android:textSize="14sp" android:textColor="#424242"/>
+
+        <TextView android:id="@+id/tvStatTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total     : —"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnViewStats"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="📊  Actualiser les statistiques"
+        android:backgroundTint="#4527A0"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
